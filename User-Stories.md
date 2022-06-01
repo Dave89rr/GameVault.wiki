@@ -44,45 +44,59 @@
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/create`
     * Create a new collection
+      * So that I can create a collection to late organize my video games by categories (i.e. RPG collection, vs FPS collection)
   * When I'm on `/games/:gameId/reviews`
     * Add a review to a game
+      * So that I can share my opinion on a specific game
   * When I'm on `/collections/:collectionId/games`
     * Add a game to a collection
+      * So that I can flesh out the collection by adding games that I want to have in that collection
+* As a logged out user, I want to be able to:
+  * When I'm on `/sign-up`
+    * Create a new account
+      * So that I can start creating collections of my own
 
 ### View Game Vault
-* As a logged in or logged out user, I want to be able to:
+* As a logged in user, I want to be able to:
   * When I'm on `/users/:userId`
-    * View all user collections
+    * View my own (or other users') collections
   * When I'm on `/collections/:collectionId`
     * View a specific collection
   * When I'm on `/games/:gameId`
     * View a specific game and its reviews
+      * So I can see information about a specific game and other users' opinions on it
+      * Clicking a review takes me to `/users/:userId` to view their page and collections
+      
+* As a logged out user, I want to be able to:
+  * When I'm on `/`
+    * View the home page so that I have an idea what the website is about
+      * So that I can make a decision if I want to sign up for an account
 
 ### Updating Game Vault
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/:collectionId`
     * Edit my collection
+      * So I can better organize my games
   * When I'm on `/reviews/:reviewId`
     * Edit my reviews
+      * So I can fix issues with my original review OR change my opinion about the game
   * When I'm on `/users/:userId`
     * Edit my profile
+      * So that I can keep my profile up-to-date
   * When I'm on `/games/:gameId`
     * Edit my played status
+      * So I can show off what games I've been completed
 
 ### Deleting Game Vault
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/:collectionId`
     * Delete my collection(s)
+      * So I can better organize my vault (i.e. delete a duplicate collection, etc)
   * When I'm on `/reviews/:reviewId`
     * Delete my review(s)
+      * So I can rescind my opinion about a game
   * When I'm on `/users/:userId`
     * Delete my profile
-
-
-
-
-
-
-
+      * So I can remove traces of me using this site
