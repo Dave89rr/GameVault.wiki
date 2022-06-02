@@ -1,4 +1,4 @@
-![GameVault Schema Diagram](https://user-images.githubusercontent.com/96565654/171316532-6ea98e7a-b0cc-4b2d-9fd1-5b2ebeb91097.jpg)
+![GameVault Schema Diagram](https://user-images.githubusercontent.com/6596778/171747634-393071a6-73f1-45d3-bfb8-1ba3adf60c70.png)
 
 ## `Game Genres`
 
@@ -24,6 +24,7 @@
 | email    | varchar(250) | not null |               |
 | password | varchar(250) | not null |               |
 | icon     | varchar(250) | not null |               |
+| bio      | text         | null     |               |
 
 ## `Games`
 
