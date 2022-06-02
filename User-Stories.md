@@ -63,7 +63,6 @@
     * View a specific game
       * So I can see information about a specific game 
       
-      
 * As a logged out user, I want to be able to:
   * When I'm on `/`
     * View the home page so that I have an idea what the website is about
@@ -73,9 +72,8 @@
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/:collectionId`
-    * Edit my collection
-      * So I can better organize my games
-  
+    * I can edit my collection's name or description
+      * So I can keep my collection up-to-date
   * When I'm on `/users/:userId`
     * Edit my profile
       * So that I can keep my profile up-to-date
@@ -89,7 +87,6 @@
   * When I'm on `/collections/:collectionId`
     * Delete my collection(s)
       * So I can better organize my vault (i.e. delete a duplicate collection, etc)
- 
   * When I'm on `/users/:userId`
     * Delete my profile
       * So I can remove traces of me using this site
