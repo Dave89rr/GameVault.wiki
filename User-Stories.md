@@ -37,9 +37,9 @@
     * I can log out of my account and be redirected to `/`.
       * So that I can easily log out to keep my information secure.
 
-## Game Vault
+# Game Vault
 
-### Creating Game Vault
+## Creating Game Vault
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/create`
@@ -56,7 +56,7 @@
     * Create a new account
       * So that I can start creating collections of my own
 
-### View Game Vault
+## View Game Vault
 * As a logged in user, I want to be able to:
   * When I'm on `/users/:userId`
     * View my own (or other users') collections
@@ -72,7 +72,7 @@
     * View the home page so that I have an idea what the website is about
       * So that I can make a decision if I want to sign up for an account
 
-### Updating Game Vault
+## Updating Game Vault
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/:collectionId`
@@ -88,7 +88,7 @@
     * Edit my played status
       * So I can show off what games I've been completed
 
-### Deleting Game Vault
+## Deleting Game Vault
 
 * As a logged in user, I want to be able to:
   * When I'm on `/collections/:collectionId`
