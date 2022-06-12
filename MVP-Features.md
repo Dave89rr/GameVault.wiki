@@ -19,7 +19,7 @@
 * Dynamically ***edit*** your review (should your opinion evolve)
 * Dynamically ***delete*** your review (should you wish your opinion redacted)
 
-## Played Status
+## PlayedStatus
 * ***Add*** your played status to each game
 * Easily ***view*** whether it is a game *you want to play*, are *currently playing*, or have *completed 100%*
 
