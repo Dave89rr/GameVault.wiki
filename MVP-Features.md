@@ -19,7 +19,7 @@
 * Dynamically ***edit*** your review (should your opinion evolve)
 * Dynamically ***delete*** your review (should you wish your opinion redacted)
 
-## 4.Played Status
+## Played Status
 * ***Add*** your played status to each game
 * Easily ***view*** whether it is a game *you want to play*, are *currently playing*, or have *completed 100%*
 
@@ -40,5 +40,5 @@
 * Logged in users can edit and delete their own reviews.
 * All users can view game reviews and ratings.
 
-## 4. Played Status
+## 4. PlayedStatus
 * Logged in users can record their played status (played or not).
