@@ -1,6 +1,6 @@
 # Welcome to the GameVault wiki!
 
-* GameVault allows users to create collections of games based on their preferred
+GameVault allows users to create collections of games based on their preferred
 
 ## [Minimally Viable Product Feature List](https://github.com/Dave89rr/GameVault/wiki/MVP-Feature-List)
 
