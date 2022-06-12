@@ -19,14 +19,14 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 ### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
 * Insert played status view here
 
-## Database
-[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
-
 ## Technologies Used
 * Express
 * Sequelize
 * Figma
 * Heroku
+
+## Database
+[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
 
 ## Planning
 * [Frontend Routes](https://github.com/Dave89rr/GameVault/wiki/Front-End-Routes)
