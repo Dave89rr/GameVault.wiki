@@ -25,14 +25,14 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Figma
 * Heroku
 
-## Database
-[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
-
 ## Planning
 * [Frontend Routes](https://github.com/Dave89rr/GameVault/wiki/Front-End-Routes)
 * [API Routes](https://github.com/Dave89rr/GameVault/wiki/API-Documentation)
 * [WireFrames](https://github.com/Dave89rr/GameVault/wiki/Wireframes)
   * note, not updated wireframes
+
+## Database
+[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
 
 ## Code Snippets
 
