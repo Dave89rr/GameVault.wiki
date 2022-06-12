@@ -3,7 +3,7 @@
 ## 1. Users
 * *Create* a secure User, complete with username, bio, and icon
 * *View* your vault (profile page), featuring both your user info and a complete list of your collections
-* *View GameVault with minimal fuss with our *demo user* login
+* *View* GameVault with minimal fuss with our *demo user* login
 * *Edit* your user bio and icon with ease from your vault
 
 ## 2. Collections
