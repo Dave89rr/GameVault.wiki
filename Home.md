@@ -12,14 +12,11 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Insert User profile view here
 * Insert User profile edit view here
 ### [Collections](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
-* Link to Collections mvp section here
 * Insert individual collection view here
 ### [Reviews](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
-* Link to reviews mvp section here
 * Insert Game Page/review view here
 * insert review edit view here (?)
 ### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
-* Link to played Status mvp section here
 * Insert played status view here
 
 ## Database
@@ -31,9 +28,10 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Figma
 * Heroku
 
-## Frontend Routes
-
-## API Routes
+## Planning
+* Frontend Routes
+* API Routes
+* WireFrames
 
 ## Code Snippets
 
