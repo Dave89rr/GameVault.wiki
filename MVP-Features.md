@@ -1,7 +1,7 @@
 # Implemented MVP Features
 
 ## 1. Users
-* *_Create_* a secure User, complete with username, bio, and icon
+* ***Create*** a secure user, complete with username, bio, and icon
 * *View* your vault (profile page), featuring both your user info and a complete list of your collections
 * *View* GameVault with minimal fuss with our *demo user* login
 * *Edit* your user bio and icon with ease from your vault
