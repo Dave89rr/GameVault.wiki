@@ -1,24 +1,24 @@
-# MVP Features
+# Implemented MVP Features
 
-## Users
+## 1. Users
 * *Create* a secure User, complete with username, bio, and icon
 * *View* your profile page, featuring both your user info and a complete list of your collections
 * *Edit* your user bio and icon with ease from your profile page
 
-## Collections
+## 2. Collections
 * *Create* Collections of your favorite games with custom labels and descriptions for each
 * *View* previews of your Collections from your profile page, or click on an individual collection to view all games within
 * Easily *add* and *drop* games from your collection on the collection page
 * Dynamically *update* Collection names and descriptions from the collection page
 * *Delete* Collections from your vault
 
-## Reviews
+## 3. Reviews
 * Share your opinion by *adding* a rating and review to each game
 * *View* the average rating of a game according to other GameVault users
 * Dynamically *edit* your review (should your opinion evolve)
 * Dynamically *delete* your review (should you wish to redact your opinion)
 
-## Played Status
+## 4. Played Status
 * *Add* your played status to each game
 * Easily *view* whether it is a game you want to play, are currently playing, or have completed 100%
 
