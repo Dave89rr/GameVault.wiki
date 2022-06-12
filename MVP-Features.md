@@ -7,11 +7,11 @@
 * ***Edit*** your user bio and icon with ease from your vault
 
 ## 2. Collections
-* ***Create*** Collections of your favorite games with custom labels and descriptions for each
-* ***View*** previews of your Collections from your vault, or click on an individual collection to view all games within
+* ***Create*** collections of your favorite games with custom labels and descriptions for each
+* ***View*** previews of your collections from your vault, or click on an individual collection to view all games within
 * Dynamically ***add*** and ***drop*** games to your collection from the collection page
-* Dynamically ***update*** Collection names and descriptions from the collection page
-* ***Delete*** Collections from your vault
+* Dynamically ***update*** collection names and descriptions from the collection page
+* ***Delete*** collections from your vault
 
 ## 3. Reviews
 * Share your opinion by ***adding*** a rating and review to each game
