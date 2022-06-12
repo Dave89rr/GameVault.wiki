@@ -24,8 +24,7 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Insert played status view here
 
 ## Database
-[Database Schema]()
-* Link Schema page, must update schema img link
+[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
 
 ## Technologies Used
 * Express
