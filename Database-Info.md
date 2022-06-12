@@ -1,12 +1,4 @@
-![GameVault Schema Diagram](https://user-images.githubusercontent.com/6596778/171747634-393071a6-73f1-45d3-bfb8-1ba3adf60c70.png)
-
-## `Game Genres`
-
-| Column | Type        | Nullable | Miscellaneous |
-| ------ | ----------- | -------- | ------------- |
-| id     | integer     | not null | Primary Key   |
-| name   | varchar(50) | not null |               |
-
+![GameVault Schema Diagram](https://user-images.githubusercontent.com/100968885/173255477-5ab90567-eb9f-4c51-af1e-640701b232f4.jpg)
 
 ## `Played Statuses`
 
@@ -58,7 +50,7 @@
 | stars   | integer      | not null |                    |
 
 
-## `Vaults`
+## `Entries`
 
 | Column           | Type    | Nullable | Miscellaneous                |
 | ---------------- | ------- | -------- | ---------------------------- |
