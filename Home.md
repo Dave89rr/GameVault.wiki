@@ -10,7 +10,7 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 ## Features
 ### [Users](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
 * Insert User profile view here
-* Insert User profile edit view here
+* Insert User profile edit view here (?)
 ### [Collections](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
 * Insert individual collection view here
 ### [Reviews](https://github.com/Dave89rr/GameVault/wiki/MVP-Features)
@@ -29,9 +29,10 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Heroku
 
 ## Planning
-* Frontend Routes
-* API Routes
-* WireFrames
+* [Frontend Routes](https://github.com/Dave89rr/GameVault/wiki/Front-End-Routes)
+* [API Routes](https://github.com/Dave89rr/GameVault/wiki/API-Documentation)
+* [WireFrames](https://github.com/Dave89rr/GameVault/wiki/Wireframes)
+  * note, not updated wireframes
 
 ## Code Snippets
 
