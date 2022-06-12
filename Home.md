@@ -39,5 +39,7 @@ View our favorite code snippets [here](https://github.com/Dave89rr/GameVault/wik
 ## Bugs Squashed
 Learn how we beat the bugs [here](https://github.com/Dave89rr/GameVault/wiki/Bugs-Squashed)!
 
-##Future Features
-*Add future features here
+## Future Features
+* Search games by name and genre
+* Update your rating on a game
+* Add your own games into the database
