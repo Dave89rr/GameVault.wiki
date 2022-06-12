@@ -16,7 +16,7 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 ### [Reviews](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Reviews)
 * Insert Game Page/review view here
 * insert review edit view here (?)
-### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#'Played Status')
+### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#PlayedStatus)
 * Insert played status view here
 
 ## Technologies Used
