@@ -35,5 +35,7 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 [Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
 
 ## Code Snippets
+View our favorite code snippets [here](https://github.com/Dave89rr/GameVault/wiki/Code-Snippets)!
 
 ## Bugs Squashed
+Learn how we beat the bugs [here](https://github.com/Dave89rr/GameVault/wiki/Bugs-Squashed)!
