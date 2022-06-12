@@ -1,6 +1,6 @@
 # Welcome to the GameVault wiki!
 
-**_GameVault_** is a clone of GoodReads, the classic reading list and bookshelf management app. Instead of books, GameVault allows users to cleanly organize their video game collections and leave reviews on their favorite games. GameVault was created in one week using Express and Sequelize. 
+**_GameVault_** is a clone of GoodReads, the classic reading list and bookshelf management app. Instead of books, GameVault allows users to cleanly organize their video games into collections and leave reviews on their favorite games. GameVault was created in one week using Express and Sequelize. 
 
 View the live app [here](https://gamevault-031422.herokuapp.com/)!
 
