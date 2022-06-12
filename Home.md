@@ -1,19 +1,42 @@
 # Welcome to the GameVault wiki!
 
-GameVault allows users to create collections of games based on their preferred
+**_GameVault_** is a clone of GoodReads, the classic reading list and bookshelf management app. Instead of books, GameVault allows users to cleanly organize their video game collection and leave reviews on their favorite games. GameVault was created in one week using Express and Sequelize. 
 
-## [Minimally Viable Product Feature List](https://github.com/Dave89rr/GameVault/wiki/MVP-Feature-List)
+View the live app [here](https://gamevault-031422.herokuapp.com/)!
 
-* Feature list
+## Welcome View
+* Insert landing page (un-logged in user) here
 
-## [User Stories and Acceptance Criteria](https://github.com/Dave89rr/GameVault/wiki/User-Stories)
+## Features
+### *Users*
+* Link to Users MVP section here
+* Insert User profile view here
+* Insert User profile edit view here
+### *Collections*
+* Link to Collections mvp section here
+* Insert individual collection view here
+### *Reviews*
+* Link to reviews mvp section here
+* Insert Game Page/review view here
+* insert review edit view here (?)
+### *Played Status*
+* Link to played Status mvp section here
+* Insert played status view here
 
-* User stories for each feature 
+## Database
+[Database Schema]()
+* Link Schema page, must update schema img link
 
-## [Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
+## Technologies Used
+* Express
+* Sequelize
+* Figma
+* Heroku
 
-* Schema for the database
+## Frontend Routes
 
-## [Front End Routes](https://github.com/Dave89rr/GameVault/wiki/Front-End-Routes)
+## API Routes
 
-* User accessible routes
+## Code Snippets
+
+## Bugs Squashed
