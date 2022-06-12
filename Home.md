@@ -32,7 +32,7 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
   * note, not updated wireframes
 
 ## Database
-[Database Info](https://github.com/Dave89rr/GameVault/wiki/Database-Info)
+View our database schema [here](https://github.com/Dave89rr/GameVault/wiki/Database-Info)!
 
 ## Code Snippets
 View our favorite code snippets [here](https://github.com/Dave89rr/GameVault/wiki/Code-Snippets)!
