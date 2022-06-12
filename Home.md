@@ -8,15 +8,15 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * Insert landing page (un-logged in user) here
 
 ## Features
-### [Users](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Users)
+#### [Users](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Users)
 * Insert User profile view here
 * Insert User profile edit view here (?)
-### [Collections](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Collections)
+#### [Collections](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Collections)
 * Insert individual collection view here
-### [Reviews](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Reviews)
+#### [Reviews](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Reviews)
 * Insert Game Page/review view here
 * insert review edit view here (?)
-### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#PlayedStatus)
+#### [Played Status](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#PlayedStatus)
 * Insert played status view here
 
 ## Technologies Used
