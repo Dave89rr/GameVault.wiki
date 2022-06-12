@@ -6,20 +6,20 @@
 * ***View*** GameVault with minimal fuss with our **demo user** login
 * ***Edit*** your user bio and icon with ease from your vault
 
-## 2. Collections
+## Collections
 * ***Create*** collections of your favorite games with custom labels and descriptions for each
 * ***View*** previews of your collections from your vault, or click on an individual collection to view all games within
 * Dynamically ***add*** and ***drop*** games to your collection from the collection page
 * Dynamically ***update*** collection names and descriptions from the collection page
 * ***Delete*** collections from your vault
 
-## 3. Reviews
+## Reviews
 * Share your opinion by ***adding*** a rating and review to each game
 * ***View*** the average rating of a game according to other GameVault users
 * Dynamically ***edit*** your review (should your opinion evolve)
 * Dynamically ***delete*** your review (should you wish your opinion redacted)
 
-## 4. Played Status
+## 4.Played Status
 * ***Add*** your played status to each game
 * Easily ***view*** whether it is a game *you want to play*, are *currently playing*, or have *completed 100%*
 
