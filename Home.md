@@ -39,7 +39,6 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 * [Frontend Routes](https://github.com/Dave89rr/GameVault/wiki/Front-End-Routes)
 * [API Routes](https://github.com/Dave89rr/GameVault/wiki/API-Documentation)
 * [WireFrames](https://github.com/Dave89rr/GameVault/wiki/Wireframes)
-  * note, not updated wireframes
 
 ## Database
 View our database schema [here](https://github.com/Dave89rr/GameVault/wiki/Database-Info)!
