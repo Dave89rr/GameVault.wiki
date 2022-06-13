@@ -5,7 +5,7 @@
 View the live app [here](https://gamevault-031422.herokuapp.com/)!
 
 ## Welcome View
-* Insert landing page (un-logged in user) here
+![au-home](https://user-images.githubusercontent.com/100968885/173275574-6579b779-fb0d-47dc-8334-b1e75a32bcf0.png)
 
 ## Features
 ### [Users](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Users)
