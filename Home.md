@@ -12,7 +12,11 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 ## Features
 ### [Users](https://github.com/Dave89rr/GameVault/wiki/MVP-Features#Users)
 ![sign-up](https://user-images.githubusercontent.com/100968885/173275763-49df3b82-9067-4fdf-9edd-32d046a5c054.png)
+*sign-up*
+![log-in](https://user-images.githubusercontent.com/100968885/173276859-8df54635-a4e2-49e2-b129-bbda8ea8d021.png)
+*log-in*
 ![vault](https://user-images.githubusercontent.com/100968885/173275812-44e83b38-3586-4d46-bdc6-22ec27e8b280.png)
+*vault/profile page*
 ![user=edit=1](https://user-images.githubusercontent.com/100968885/173276579-d844fa64-9c40-4ab7-b310-fb67d22e4caa.png)
 
 
