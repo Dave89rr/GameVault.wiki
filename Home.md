@@ -31,7 +31,9 @@ View the live app [here](https://gamevault-031422.herokuapp.com/)!
 
 ## Technologies Used
 * Express
+* PostgreSQL
 * Sequelize
+* Pug
 * Figma
 * Heroku
 
